@@ -55,5 +55,5 @@
    * Deadline : 12:00, Nov. 30
    * Goal: In this lab, you will reconstruct the UE initial access procedure from cell search, MIB/SIB1 and four-step Random Access to RRC_CONNECTED using the supplied OAI UE/gNB logs and a Wireshark MAC-NR trace, and draw the corresponding UE–gNB message sequence chart.
    * delivery: https://hackmd.io/16Lfm4lLTHuzq-WrE7PUcA
-   * GitHub: https://github.com/oliver-notes/WC-2026-M11302231-Oliver/blob/main/Lab5/Lab5_report.md
+   * GitHub: https://github.com/oliver-notes/WC-2026-M11302231-Oliver/blob/main/Lab5/Lab 5_ From Initial Access to RRC Connection Setup.md
    * Peer review : Vote the Top3 (DL: 23:59, Dec. 2)
