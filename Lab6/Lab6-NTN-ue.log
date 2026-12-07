@@ -1,0 +1,598 @@
+CMDLINE: "./cmake_targets/ran_build/build/nr-uesoftmodem" "-O" "targets/PROJECTS/GENERIC-NR-5GC/CONF/ue.conf" "--band" "254" "-C" "2488400000" "--CO" "-873500000" "-r" "25" "--numerology" "0" "--ssb" "60" "--rfsim" "--rfsimulator.serveraddr" "127.0.0.1" "--rfsimulator.prop_delay" "20" "--rfsimulator.options" "chanmod" "--time-sync-I" "0.1" "--ntn-initial-time-drift" "-46" "--initial-fo" "57340" "--cont-fo-comp" "2" 
+[CONFIG] function config_libconfig_init returned 0
+[UTIL]   running in SA mode (no --phy-test, --do-ra, --nsa option present)
+[0m[UTIL]   threadCreate() for Tpool0_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool1_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool2_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool3_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool4_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool5_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool6_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool7_-1: creating thread with affinity ffffffff, priority 97
+[0m[OPT]    OPT disabled
+[0m[HW]     Version: Branch: HEAD Abrev. Hash: 91e7030 Date: Thu Dec 4 07:55:07 2025 +0000
+[0m[NR_RRC] create TASK_RRC_NRUE 
+[0m[UTIL]   threadCreate() for TASK_RRC_NRUE: creating thread with affinity ffffffff, priority 50
+[0m[UTIL]   threadCreate() for TASK_NAS_NRUE: creating thread with affinity ffffffff, priority 50
+[0m[SIM]    UICC simulation: IMSI=2089900007487, IMEISV=6754567890123413, Ki=fec86ba6eb707ed08905757b1bb44b8f, OPc=C42449363BBAD02B66D16BC975D77CC1, DNN=oai, SST=0x01, SD=0x000001
+[0m[NR_MAC] [UE0] Initializing MAC
+[0m[NR_MAC] Initializing dl and ul config_request. num_slots = 10
+[0m[RLC]    Activated srb0 for UE 0
+[0m[UTIL]   threadCreate() for time source iq samples: creating thread with affinity ffffffff, priority 2
+[0m[UTIL]   time manager configuration: [time source: iq_samples] [mode: standalone] [server IP: 127.0.0.1} [server port: 7374] (server IP/port not used)
+[0m[PHY]    Set UE_fo_compensation 0, UE_scan_carrier 0, UE_no_timing_correction 0 
+, chest-freq 0, chest-time 0
+[0m[PHY]    Set UE nb_rx_antenna 1, nb_tx_antenna 1, threequarter_fs 0, ssb_start_subcarrier 60
+[0m[PHY]    SA init parameters. DL freq 2488400000 UL offset -873500000 SSB numerology 0 N_RB_DL 25
+[0m[PHY]    Init: N_RB_DL 25, first_carrier_offset 362, nb_prefix_samples 36,nb_prefix_samples0 40, ofdm_symbol_size 512
+[0m[93m[PHY]    samples_per_subframe 7680/per second 7680000, wCP 7168
+[0m[UTIL]   threadCreate() for SYNC__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for DL__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for DL__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for DL__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for DL__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for UL__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for UL__actor: creating thread with affinity ffffffff, priority 97
+[0m[PHY]    Initializing UE vars for gNB TXant 1, UE RXant 1
+[0m[PHY]    prs_config configuration NOT found..!! Skipped configuring UE for the PRS reception
+[0m[PHY]    HW: Configuring card 0, sample_rate 7680000.000000, tx/rx num_channels 1/1, duplex_mode FDD
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_freq 1614900000 Hz, rx_freq 2488400000 Hz, tune_offset 0
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_gain 0, rx_gain 110
+[0m[PHY]    HW: Configuring card 1, sample_rate 7680000.000000, tx/rx num_channels 1/1, duplex_mode FDD
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_freq 1614900000 Hz, rx_freq 2488400000 Hz, tune_offset 0
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_gain 0, rx_gain 110
+[0m[PHY]    HW: Configuring card 2, sample_rate 7680000.000000, tx/rx num_channels 1/1, duplex_mode FDD
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_freq 1614900000 Hz, rx_freq 2488400000 Hz, tune_offset 0
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_gain 0, rx_gain 110
+[0m[PHY]    HW: Configuring card 3, sample_rate 7680000.000000, tx/rx num_channels 1/1, duplex_mode FDD
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_freq 1614900000 Hz, rx_freq 2488400000 Hz, tune_offset 0
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_gain 0, rx_gain 110
+[0m[PHY]    HW: Configuring card 4, sample_rate 7680000.000000, tx/rx num_channels 1/1, duplex_mode FDD
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_freq 1614900000 Hz, rx_freq 2488400000 Hz, tune_offset 0
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_gain 0, rx_gain 110
+[0m[PHY]    HW: Configuring card 5, sample_rate 7680000.000000, tx/rx num_channels 1/1, duplex_mode FDD
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_freq 1614900000 Hz, rx_freq 2488400000 Hz, tune_offset 0
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_gain 0, rx_gain 110
+[0m[PHY]    HW: Configuring card 6, sample_rate 7680000.000000, tx/rx num_channels 1/1, duplex_mode FDD
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_freq 1614900000 Hz, rx_freq 2488400000 Hz, tune_offset 0
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_gain 0, rx_gain 110
+[0m[PHY]    HW: Configuring card 7, sample_rate 7680000.000000, tx/rx num_channels 1/1, duplex_mode FDD
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_freq 1614900000 Hz, rx_freq 2488400000 Hz, tune_offset 0
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_gain 0, rx_gain 110
+[0m[PHY]    Intializing UE Threads for instance 0 ...
+[0m[UTIL]   threadCreate() for UEthread_0: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for L1_UE_stats_0: creating thread with affinity ffffffff, priority 1
+[0mUE threads created by 2542299
+TYPE <CTRL-C> TO TERMINATE
+[OCM]    Channel Model (inside of new_channel_desc_scm)=33
+
+[0m[OCM]    [CHANNEL] Getting new channel descriptor, nb_tx 1, nb_rx 1, nb_taps 1, channel_length 1
+[0mSAT_LEO_TRANS: satellite orbit height 600.000000 km
+[OCM]    Model rfsimu_channel_enB0 type SAT_LEO_TRANS allocated from config file, list modellist_rfsimu_1
+[0m[OCM]    Channel Model (inside of new_channel_desc_scm)=33
+
+[0m[OCM]    [CHANNEL] Getting new channel descriptor, nb_tx 1, nb_rx 1, nb_taps 1, channel_length 1
+[0mSAT_LEO_TRANS: satellite orbit height 600.000000 km
+[OCM]    Model rfsimu_channel_ue0 type SAT_LEO_TRANS allocated from config file, list modellist_rfsimu_1
+[0m[HW]     CirSize = 614400
+[0m[HW]     propagation delay 20.000000 ms, 153600 samples
+[0m[HW]     Running as client: will connect to a rfsimulator server side
+[0mInitializing random number generator, seed 6364590048435051418
+[HW]     [RRU] has loaded RFSIMULATOR device.
+[0m[HW]     Trying to connect to 127.0.0.1:4043
+[0m[HW]     Connection to 127.0.0.1:4043 established
+[0m[HW]     Random channel rfsimu_channel_enB0 in rfsimulator activated
+[0m[HW]     Satellite orbit: time -385.663820 s, Position = (0.000000, -2830809.071626, 6377900.000000), Velocity = (0.000000, 6908.109944, 3066.140939)
+[0m[HW]     Downlink delay 18.885125 ms, Doppler shift SAT->UE 57.341459 kHz
+[0m[HW]     Satellite orbit: time -384.663820 s, Position = (0.000000, -2823899.302515, 6380962.399141), Velocity = (0.000000, 6911.426927, 3058.656745)
+[0m[HW]     Downlink delay 18.839039 ms, Doppler shift SAT->UE 57.341425 kHz
+[0m[93m[PHY]    SSB position provided
+[0m[93m[NR_PHY] Starting sync detection
+[0m[PHY]    [UE thread Synch] Running Initial Synch 
+[0m[NR_PHY] Starting cell search with center freq: 2488400000, bandwidth: 25. Scanning for 1 number of GSCN.
+[0m[NR_PHY] Scanning GSCN: 0, with SSB offset: 60, SSB Freq: 0.000000
+[0m[32m[PHY]    Initial sync: pbch decoded sucessfully, ssb index 0
+[0m[PHY]    pbch rx ok. rsrp:51 dB/RE, adjust_rxgain:-1 dB
+[0m[NR_PHY] Cell Detected with GSCN: 0, SSB SC offset: 60, SSB Ref: 0.000000, PSS Corr peak: 90 dB, PSS Corr Average: 63
+[0m[PHY]    [UE0] In synch, rx_offset 29480 samples
+[0m[PHY]    [UE 0] Measured Carrier Frequency offset 57422 Hz
+[0m[32m[PHY]    Initial sync successful, PCI: 0
+[0m[PHY]    Got synch: hw_slot_offset 8, carrier off 57422 Hz, rxgain 0.000000 (DL 2488400000.000000 Hz, UL 1614900000.000000 Hz)
+[0m[32m[PHY]    UE synchronized! decoded_frame_rx=696 UE->init_sync_frame=0 trashed_frames=4
+[0m[PHY]    Resynchronizing RX by 29480 samples
+[0m[HW]     received write reorder clear context
+[0m[32m[NR_RRC] SIB1 decoded
+[0m[PHY]    N_TA_offset changed from 0 to 100
+[0m[NR_RRC] [UE 0] 720:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB2
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[0m[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 37.641668 ms, total_ta_drift = -92.171602 µs/s, total_ta_drift_variant = 0.044296 µs/s², ms_since_epoch = 44 ms, computed timing_advance = 289056 samples
+[0m[MAC]    Initialization of 4-Step CBRA procedure
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 737, Slot 4, Symbol 0, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 737.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 7
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 751, Slot 4, Symbol 4, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 751.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 36
+[0m[PHY]    [UE 0] RAR-Msg2 decoded
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 003d] Got BI RAR subPDU 5 ms
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 003d] Got RAPID RAR subPDU
+[0m[93m[NR_MAC] [UE 0][RAPROC][752.1] Received RAR preamble (37) doesn't match the intended RAPID (36)
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 761, Slot 4, Symbol 2, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 761.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 39
+[0m[PHY]    [UE 0] RAR-Msg2 decoded
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 003b] Got BI RAR subPDU 5 ms
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 003b] Got RAPID RAR subPDU
+[0m[93m[NR_MAC] [UE 0][RAPROC][762.1] Received RAR preamble (37) doesn't match the intended RAPID (39)
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 771, Slot 4, Symbol 6, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 771.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 24
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 781, Slot 4, Symbol 8, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 781.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 52
+[0m[PHY]    [UE 0] RAR-Msg2 decoded
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 0041] Got BI RAR subPDU 5 ms
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 0041] Got RAPID RAR subPDU
+[0m[93m[NR_MAC] [UE 0][RAPROC][782.1] Received RAR preamble (55) doesn't match the intended RAPID (52)
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 791, Slot 4, Symbol 2, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 791.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 9
+[0m[PHY]    [UE 0] RAR-Msg2 decoded
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 003b] Got BI RAR subPDU 5 ms
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 003b] Got RAPID RAR subPDU
+[0m[93m[NR_MAC] [UE 0][RAPROC][792.1] Received RAR preamble (8) doesn't match the intended RAPID (9)
+[0m[HW]     Satellite orbit: time -383.662955 s, Position = (0.000000, -2816980.238506, 6384019.951869), Velocity = (0.000000, 6914.738662, 3051.162483)
+[0m[HW]     Downlink delay 18.792914 ms, Doppler shift SAT->UE 57.341324 kHz
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 801, Slot 4, Symbol 8, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 801.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 25
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 811, Slot 4, Symbol 6, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 811.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 3
+[0m[PHY]    [UE 0] RAR-Msg2 decoded
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 003f] Got BI RAR subPDU 5 ms
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 003f] Got RAPID RAR subPDU
+[0m[32m[NR_MAC] [UE 0][RAPROC][812.1] Found RAR with the intended RAPID 3
+[0m[93m[MAC]    received TA command 36
+[0m[32m[NR_MAC] [RAPROC][816.9] RA-Msg3 transmitted
+[0m[NR_MAC] [RAPROC][822.2] RA-Msg3 retransmitted
+[0m[NR_MAC] [RAPROC][827.5] RA-Msg3 retransmitted
+[0m[NR_MAC] [RAPROC][832.9] RA-Msg3 retransmitted
+[0m[93m[MAC]    [UE 0] Contention resolution failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 843, Slot 4, Symbol 10, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 843.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 1
+[0m[PHY]    [UE 0] RAR-Msg2 decoded
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 0043] Got BI RAR subPDU 5 ms
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 0043] Got RAPID RAR subPDU
+[0m[93m[NR_MAC] [UE 0][RAPROC][844.1] Received RAR preamble (3) doesn't match the intended RAPID (1)
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 853, Slot 4, Symbol 6, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 853.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 31
+[0m[PHY]    [UE 0] RAR-Msg2 decoded
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 003f] Got BI RAR subPDU 5 ms
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 003f] Got RAPID RAR subPDU
+[0m[93m[NR_MAC] [UE 0][RAPROC][854.1] Received RAR preamble (30) doesn't match the intended RAPID (31)
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 863, Slot 4, Symbol 0, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 863.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 29
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 873, Slot 4, Symbol 10, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 873.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 11
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 883, Slot 4, Symbol 0, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 883.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 29
+[0mEntering ITTI signals handler
+TYPE <CTRL-C> TO TERMINATE
+[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 893, Slot 4, Symbol 10, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 893.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 26
+[0m[HW]     Satellite orbit: time -382.662001 s, Position = (0.000000, -2810057.249627, 6387070.272341), Velocity = (0.000000, 6918.042563, 3043.663969)
+[0m[HW]     Downlink delay 18.746784 ms, Doppler shift SAT->UE 57.341154 kHz
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 903, Slot 4, Symbol 2, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 903.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 57
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 913, Slot 4, Symbol 4, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 913.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 24
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 923, Slot 4, Symbol 6, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 923.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 36
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 933, Slot 4, Symbol 6, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 933.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 5
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 943, Slot 4, Symbol 6, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 943.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 11
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 953, Slot 4, Symbol 8, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 953.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 63
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 963, Slot 4, Symbol 0, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 963.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 47
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 973, Slot 4, Symbol 0, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 973.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 52
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 983, Slot 4, Symbol 0, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 983.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 54
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 993, Slot 4, Symbol 8, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 993.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 20
+[0m[HW]     Satellite orbit: time -381.661047 s, Position = (0.000000, -2803130.956864, 6390113.085750), Velocity = (0.000000, 6921.338332, 3036.161877)
+[0m[HW]     Downlink delay 18.700654 ms, Doppler shift SAT->UE 57.340915 kHz
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 1003, Slot 4, Symbol 10, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 1003.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 3, first_nonzero_root_idx 0, preambleIndex = 15
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 1013, Slot 4, Symbol 2, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 1013.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 57
+[0m[93m[NR_RRC] [UE 0] Timer T300 expired! No timely response to RRCSetupRequest
+[0m[MAC]    Initialization of 4-Step CBRA procedure
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 1016, Slot 4, Symbol 0, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 1016.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 18
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 2, Slot 4, Symbol 10, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 2.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 17
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 12, Slot 4, Symbol 6, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 12.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 18
+[0m[NR_RRC] [UE 0] 17:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 17 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[0m[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 37.361465 ms, total_ta_drift = -92.170691 µs/s, total_ta_drift_variant = 0.044297 µs/s², ms_since_epoch = 44 ms, computed timing_advance = 286904 samples
+[0m[HW]     Satellite orbit: time -380.660165 s, Position = (0.000000, -2796201.871474, 6393148.168466), Velocity = (0.000000, 6924.625729, 3028.656761)
+[0m[HW]     Downlink delay 18.654528 ms, Doppler shift SAT->UE 57.340606 kHz
+[0m[HW]     Satellite orbit: time -379.660139 s, Position = (0.000000, -2789275.426468, 6396173.153168), Velocity = (0.000000, 6927.902188, 3021.154504)
+[0m[HW]     Downlink delay 18.608442 ms, Doppler shift SAT->UE 57.340228 kHz
+[0m[HW]     Satellite orbit: time -378.659185 s, Position = (0.000000, -2782339.278694, 6399193.429506), Velocity = (0.000000, 6931.173547, 3013.641738)
+[0m[HW]     Downlink delay 18.562313 ms, Doppler shift SAT->UE 57.339780 kHz
+[0m[NR_RRC] [UE 0] 321:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 321 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 37.081264 ms, total_ta_drift = -92.168761 µs/s, total_ta_drift_variant = 0.044299 µs/s², ms_since_epoch = 44 ms, computed timing_advance = 284752 samples
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 325, Slot 4, Symbol 6, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 325.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 20
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 335, Slot 4, Symbol 10, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 335.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 5
+[0m[PHY]    [UE 0] RAR-Msg2 decoded
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 0043] Got BI RAR subPDU 5 ms
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 0043] Got RAPID RAR subPDU
+[0m[93m[NR_MAC] [UE 0][RAPROC][336.1] Received RAR preamble (6) doesn't match the intended RAPID (5)
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 345, Slot 4, Symbol 2, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 345.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 27
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 355, Slot 4, Symbol 4, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 355.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 17
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 365, Slot 4, Symbol 0, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 365.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 20
+[0m[PHY]    [UE 0] RAR-Msg2 decoded
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 0039] Got BI RAR subPDU 5 ms
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 0039] Got RAPID RAR subPDU
+[0m[93m[NR_MAC] [UE 0][RAPROC][366.1] Received RAR preamble (23) doesn't match the intended RAPID (20)
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 375, Slot 4, Symbol 8, Fdm 0
+[0m[HW]     Satellite orbit: time -377.658232 s, Position = (0.000000, -2775399.860518, 6402206.184140), Velocity = (0.000000, 6934.436759, 3006.125429)
+[0m[HW]     Downlink delay 18.516185 ms, Doppler shift SAT->UE 57.339260 kHz
+[0m[PHY]    PRACH [UE 0] in frame.slot 375.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 11
+[0m[PHY]    [UE 0] RAR-Msg2 decoded
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 0041] Got BI RAR subPDU 5 ms
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 0041] Got RAPID RAR subPDU
+[0m[93m[NR_MAC] [UE 0][RAPROC][376.1] Received RAR preamble (10) doesn't match the intended RAPID (11)
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 385, Slot 4, Symbol 8, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 385.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 48
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_RRC] RRC moved into IDLE state
+[0m[NAS]    [UE 0] Received NR_NAS_CONN_RELEASE_IND: cause OTHER
+[0m[NR_MAC] [UE0] Initializing MAC
+[0m[93m[PHY]    SSB position provided
+[0m[93m[NR_PHY] Starting sync detection
+[0m[PHY]    [UE thread Synch] Running Initial Synch 
+[0m[NR_PHY] Starting cell search with center freq: 2488400000, bandwidth: 25. Scanning for 1 number of GSCN.
+[0m[NR_PHY] Scanning GSCN: 0, with SSB offset: 60, SSB Freq: 0.000000
+[0m[32m[PHY]    Initial sync: pbch decoded sucessfully, ssb index 0
+[0m[PHY]    pbch rx ok. rsrp:51 dB/RE, adjust_rxgain:-1 dB
+[0m[NR_PHY] Cell Detected with GSCN: 0, SSB SC offset: 60, SSB Ref: 0.000000, PSS Corr peak: 90 dB, PSS Corr Average: 63
+[0m[PHY]    [UE0] In synch, rx_offset 37844 samples
+[0m[PHY]    [UE 0] Measured Carrier Frequency offset 57337 Hz
+[0m[32m[PHY]    Initial sync successful, PCI: 0
+[0m[PHY]    Got synch: hw_slot_offset 10, carrier off 57337 Hz, rxgain 0.000000 (DL 2488400000.000000 Hz, UL 1614900000.000000 Hz)
+[0m[32m[PHY]    UE synchronized! decoded_frame_rx=392 UE->init_sync_frame=0 trashed_frames=4
+[0m[PHY]    Resynchronizing RX by 37844 samples
+[0m[HW]     received write reorder clear context
+[0m[32m[NR_RRC] SIB1 decoded
+[0m[NR_RRC] [UE 0] 416:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB2
+[0m[NR_RRC] [UE 0] 433:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 433 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[0m[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 36.978040 ms, total_ta_drift = -92.167355 µs/s, total_ta_drift_variant = 0.044320 µs/s², ms_since_epoch = 44 ms, computed timing_advance = 283960 samples
+[0m[MAC]    Initialization of 4-Step CBRA procedure
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 437, Slot 4, Symbol 6, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 437.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 3, first_nonzero_root_idx 0, preambleIndex = 15
+[0m[PHY]    [UE 0] RAR-Msg2 decoded
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 003f] Got BI RAR subPDU 5 ms
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 003f] Got RAPID RAR subPDU
+[0m[32m[NR_MAC] [UE 0][RAPROC][438.1] Found RAR with the intended RAPID 15
+[0m[93m[MAC]    received TA command 47
+[0m[32m[NR_MAC] [RAPROC][442.9] RA-Msg3 transmitted
+[0m[32m[MAC]    [UE 0][443.6][RAPROC] 4-Step RA procedure succeeded. CBRA: Contention Resolution is successful.
+[0m[NR_RRC] [UE0][RAPROC] Logical Channel DL-CCCH (SRB0), Received NR_RRCSetup
+[0m[RLC]    Added srb 1 to UE 0
+[0m[NR_RRC] State = NR_RRC_CONNECTED
+[0m[NAS]    Generate Initial NAS Message: Registration Request
+[0m[NAS]    [UE 0] Received NR_NAS_CONN_ESTABLISH_IND: asCause 0
+[0m[NR_RRC] [UE 0][RAPROC] Logical Channel UL-DCCH (SRB1), Generating RRCSetupComplete (bytes32)
+[0m[MAC]    [UE 0] Applying CellGroupConfig from gNodeB
+[0m[NR_RRC] [UE0][RAPROC] Logical Channel DL-CCCH (SRB0), Received NR_RRCSetup
+[0m[NR_RRC] State = NR_RRC_CONNECTED
+[0m[NAS]    Generate Initial NAS Message: Registration Request
+[0m[NAS]    [UE 0] Received NR_NAS_CONN_ESTABLISH_IND: asCause 0
+[0m[NR_RRC] [UE 0][RAPROC] Logical Channel UL-DCCH (SRB1), Generating RRCSetupComplete (bytes32)
+[0m[MAC]    [UE 0] Applying CellGroupConfig from gNodeB
+[0m[NR_RRC] [UE0][RAPROC] Logical Channel DL-CCCH (SRB0), Received NR_RRCSetup
+[0m[NR_RRC] State = NR_RRC_CONNECTED
+[0m[NAS]    Generate Initial NAS Message: Registration Request
+[0m[NAS]    [UE 0] Received NR_NAS_CONN_ESTABLISH_IND: asCause 0
+[0m[NR_RRC] [UE 0][RAPROC] Logical Channel UL-DCCH (SRB1), Generating RRCSetupComplete (bytes32)
+[0m[MAC]    [UE 0] Applying CellGroupConfig from gNodeB
+[0m[NR_RRC] [UE0][RAPROC] Logical Channel DL-CCCH (SRB0), Received NR_RRCSetup
+[0m[NR_RRC] State = NR_RRC_CONNECTED
+[0m[NAS]    Generate Initial NAS Message: Registration Request
+[0m[NAS]    [UE 0] Received NR_NAS_CONN_ESTABLISH_IND: asCause 0
+[0m[NR_RRC] [UE 0][RAPROC] Logical Channel UL-DCCH (SRB1), Generating RRCSetupComplete (bytes32)
+[0m[MAC]    [UE 0] Applying CellGroupConfig from gNodeB
+[0m[HW]     Satellite orbit: time -376.657278 s, Position = (0.000000, -2768457.178290, 6405211.414307), Velocity = (0.000000, 6937.691821, 2998.605585)
+[0m[HW]     Downlink delay 18.470057 ms, Doppler shift SAT->UE 57.338669 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -375.656324 s, Position = (0.000000, -2761511.243783, 6408209.114913), Velocity = (0.000000, 6940.938727, 2991.082219)
+[0m[HW]     Downlink delay 18.423930 ms, Doppler shift SAT->UE 57.338005 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -374.655370 s, Position = (0.000000, -2754562.063355, 6411199.283217), Velocity = (0.000000, 6944.177475, 2983.555337)
+[0m[HW]     Downlink delay 18.377803 ms, Doppler shift SAT->UE 57.337269 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[0m[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 36.697854 ms, total_ta_drift = -92.164185 µs/s, total_ta_drift_variant = 0.044325 µs/s², ms_since_epoch = 44 ms, computed timing_advance = 281808 samples
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -373.654416 s, Position = (0.000000, -2747609.641557, 6414181.917254), Velocity = (0.000000, 6947.408063, 2976.024943)
+[0m[HW]     Downlink delay 18.331677 ms, Doppler shift SAT->UE 57.336460 kHz
+[0m[HW]     Satellite orbit: time -372.653462 s, Position = (0.000000, -2740653.994700, 6417157.010027), Velocity = (0.000000, 6950.630482, 2968.491057)
+[0m[HW]     Downlink delay 18.285551 ms, Doppler shift SAT->UE 57.335577 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -371.652508 s, Position = (0.000000, -2733695.122817, 6420124.561524), Velocity = (0.000000, 6953.844733, 2960.953678)
+[0m[HW]     Downlink delay 18.239426 ms, Doppler shift SAT->UE 57.334620 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[NR_RRC] [UE 0] 17:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 17 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[0m[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 36.417677 ms, total_ta_drift = -92.159379 µs/s, total_ta_drift_variant = 0.044330 µs/s², ms_since_epoch = 44 ms, computed timing_advance = 279656 samples
+[0m[HW]     Satellite orbit: time -370.651554 s, Position = (0.000000, -2726733.041330, 6423084.565169), Velocity = (0.000000, 6957.050809, 2953.412822)
+[0m[HW]     Downlink delay 18.193302 ms, Doppler shift SAT->UE 57.333587 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -369.650672 s, Position = (0.000000, -2719768.254164, 6426036.807679), Velocity = (0.000000, 6960.248478, 2945.869036)
+[0m[HW]     Downlink delay 18.147182 ms, Doppler shift SAT->UE 57.332480 kHz
+[0m[HW]     Satellite orbit: time -368.650647 s, Position = (0.000000, -2712806.233951, 6428978.981692), Velocity = (0.000000, 6963.435242, 2938.328246)
+[0m[HW]     Downlink delay 18.101103 ms, Doppler shift SAT->UE 57.331297 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[NR_RRC] [UE 0] 321:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 321 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[0m[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 36.137527 ms, total_ta_drift = -92.153909 µs/s, total_ta_drift_variant = 0.044337 µs/s², ms_since_epoch = 44 ms, computed timing_advance = 277505 samples
+[0m[HW]     Satellite orbit: time -367.649693 s, Position = (0.000000, -2705834.561459, 6431916.334656), Velocity = (0.000000, 6966.616784, 2930.777002)
+[0m[HW]     Downlink delay 18.054982 ms, Doppler shift SAT->UE 57.330036 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -366.648739 s, Position = (0.000000, -2698859.712117, 6434846.125923), Velocity = (0.000000, 6969.790136, 2923.222317)
+[0m[HW]     Downlink delay 18.008862 ms, Doppler shift SAT->UE 57.328698 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -365.647785 s, Position = (0.000000, -2691881.686866, 6437768.355099), Velocity = (0.000000, 6972.955297, 2915.664192)
+[0m[HW]     Downlink delay 17.962742 ms, Doppler shift SAT->UE 57.327282 kHz
+[0m[NR_RRC] [UE 0] 625:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 625 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[0m[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 35.857382 ms, total_ta_drift = -92.146969 µs/s, total_ta_drift_variant = 0.044365 µs/s², ms_since_epoch = 44 ms, computed timing_advance = 275353 samples
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -364.646831 s, Position = (0.000000, -2684900.499351, 6440683.016465), Velocity = (0.000000, 6976.112261, 2908.102642)
+[0m[HW]     Downlink delay 17.916625 ms, Doppler shift SAT->UE 57.325788 kHz
+[0m[HW]     Satellite orbit: time -363.645877 s, Position = (0.000000, -2677916.156874, 6443590.106979), Velocity = (0.000000, 6979.261025, 2900.537674)
+[0m[HW]     Downlink delay 17.870508 ms, Doppler shift SAT->UE 57.324214 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -362.644923 s, Position = (0.000000, -2670928.664007, 6446489.624733), Velocity = (0.000000, 6982.401587, 2892.969294)
+[0m[HW]     Downlink delay 17.824392 ms, Doppler shift SAT->UE 57.322560 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[NR_RRC] [UE 0] 929:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 929 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[0m[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 35.577268 ms, total_ta_drift = -92.138954 µs/s, total_ta_drift_variant = 0.044375 µs/s², ms_since_epoch = 44 ms, computed timing_advance = 273202 samples
+[0m[HW]     Satellite orbit: time -361.643969 s, Position = (0.000000, -2663938.035327, 6449381.563680), Velocity = (0.000000, 6985.533939, 2885.397518)
+[0m[HW]     Downlink delay 17.778278 ms, Doppler shift SAT->UE 57.320826 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -360.643015 s, Position = (0.000000, -2656944.273597, 6452265.922682), Velocity = (0.000000, 6988.658082, 2877.822349)
+[0m[HW]     Downlink delay 17.732166 ms, Doppler shift SAT->UE 57.319011 kHz
+[0m[HW]     Satellite orbit: time -359.642061 s, Position = (0.000000, -2649947.386124, 6455142.698715), Velocity = (0.000000, 6991.774011, 2870.243793)
+[0m[HW]     Downlink delay 17.686055 ms, Doppler shift SAT->UE 57.317114 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[NR_RRC] [UE 0] 209:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 209 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[0m[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 35.297178 ms, total_ta_drift = -92.129850 µs/s, total_ta_drift_variant = 0.044406 µs/s², ms_since_epoch = 44 ms, computed timing_advance = 271051 samples
+[0m[HW]     Satellite orbit: time -358.641179 s, Position = (0.000000, -2642947.892082, 6458011.679282), Velocity = (0.000000, 6994.881497, 2862.662415)
+[0m[HW]     Downlink delay 17.639949 ms, Doppler shift SAT->UE 57.315134 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -357.641154 s, Position = (0.000000, -2635951.283949, 6460870.625438), Velocity = (0.000000, 6997.978114, 2855.084162)
+[0m[HW]     Downlink delay 17.593883 ms, Doppler shift SAT->UE 57.313073 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -356.640200 s, Position = (0.000000, -2628945.081712, 6463724.635792), Velocity = (0.000000, 7001.069385, 2847.495517)
+[0m[HW]     Downlink delay 17.547777 ms, Doppler shift SAT->UE 57.310926 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[NR_RRC] [UE 0] 513:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 513 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[0m[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 35.017119 ms, total_ta_drift = -92.119622 µs/s, total_ta_drift_variant = 0.044419 µs/s², ms_since_epoch = 44 ms, computed timing_advance = 268900 samples
+[0m[HW]     Satellite orbit: time -355.639246 s, Position = (0.000000, -2621935.788462, 6466571.048955), Velocity = (0.000000, 7004.152427, 2839.903525)
+[0m[HW]     Downlink delay 17.501673 ms, Doppler shift SAT->UE 57.308695 kHz
+[0m[HW]     Satellite orbit: time -354.638292 s, Position = (0.000000, -2614923.416084, 6469409.860104), Velocity = (0.000000, 7007.227236, 2832.308198)
+[0m[HW]     Downlink delay 17.455570 ms, Doppler shift SAT->UE 57.306378 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -353.637338 s, Position = (0.000000, -2607907.968262, 6472241.067750), Velocity = (0.000000, 7010.293808, 2824.709539)
+[0m[HW]     Downlink delay 17.409469 ms, Doppler shift SAT->UE 57.303975 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[NR_RRC] [UE 0] 817:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 817 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[0m[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 34.737088 ms, total_ta_drift = -92.107861 µs/s, total_ta_drift_variant = 0.044453 µs/s², ms_since_epoch = 44 ms, computed timing_advance = 266749 samples
+[0m[HW]     Satellite orbit: time -352.636384 s, Position = (0.000000, -2600889.456892, 6475064.667092), Velocity = (0.000000, 7013.352140, 2817.107562)
+[0m[HW]     Downlink delay 17.363371 ms, Doppler shift SAT->UE 57.301486 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -351.635430 s, Position = (0.000000, -2593867.887485, 6477880.655915), Velocity = (0.000000, 7016.402229, 2809.502273)
+[0m[HW]     Downlink delay 17.317274 ms, Doppler shift SAT->UE 57.298909 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -350.634476 s, Position = (0.000000, -2586843.269206, 6480689.030540), Velocity = (0.000000, 7019.444070, 2801.893681)
+[0m[HW]     Downlink delay 17.271179 ms, Doppler shift SAT->UE 57.296243 kHz
+[0m[NR_RRC] [UE 0] 97:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 97 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[0m[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 34.457102 ms, total_ta_drift = -92.094791 µs/s, total_ta_drift_variant = 0.044489 µs/s², ms_since_epoch = 44 ms, computed timing_advance = 264599 samples
+[0m[HW]     Satellite orbit: time -349.633522 s, Position = (0.000000, -2579815.609400, 6483489.788031), Velocity = (0.000000, 7022.477661, 2794.281796)
+[0m[HW]     Downlink delay 17.225087 ms, Doppler shift SAT->UE 57.293489 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -348.632568 s, Position = (0.000000, -2572784.917239, 6486282.924729), Velocity = (0.000000, 7025.502998, 2786.666625)
+[0m[HW]     Downlink delay 17.178997 ms, Doppler shift SAT->UE 57.290645 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -347.631687 s, Position = (0.000000, -2565751.709823, 6489068.236160), Velocity = (0.000000, 7028.519859, 2779.048731)
+[0m[HW]     Downlink delay 17.132912 ms, Doppler shift SAT->UE 57.287710 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[NR_RRC] [UE 0] 401:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 401 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[0m[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 34.177157 ms, total_ta_drift = -92.080728 µs/s, total_ta_drift_variant = 0.044526 µs/s², ms_since_epoch = 44 ms, computed timing_advance = 262449 samples
+[0m[HW]     Satellite orbit: time -346.631661 s, Position = (0.000000, -2558721.504102, 6491843.549751), Velocity = (0.000000, 7031.525891, 2771.434087)
+[0m[HW]     Downlink delay 17.086869 ms, Doppler shift SAT->UE 57.284687 kHz
+[0m[HW]     Satellite orbit: time -345.630707 s, Position = (0.000000, -2551681.769310, 6494613.811319), Velocity = (0.000000, 7034.526451, 2763.809123)
+[0m[HW]     Downlink delay 17.040786 ms, Doppler shift SAT->UE 57.281568 kHz
+[0m[NR_MAC] UE 0 RNTI 0db9 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 1/1/1
+    UL harq: 3/1/1 avg code rate 0.2, avg bit/symbol 2.0, avg per TB: (nb RBs 8.0, nb symbols 13.0)
+[0m[93m[NR_MAC] [UE 0] SR not served! SR counter 64 reached sr_MaxTransmissions 64
+[0m[93m[NR_MAC] Triggering new RA procedure for UE with RNTI db9
+[0m[MAC]    Initialization of 4-Step CBRA procedure
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 564, Slot 4, Symbol 10, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 564.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 22
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 573, Slot 4, Symbol 10, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 573.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 37
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 582, Slot 4, Symbol 0, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 582.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 26
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 591, Slot 4, Symbol 8, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 591.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 9
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 600, Slot 4, Symbol 6, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 600.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 31
+[0m[HW]     Satellite orbit: time -344.629753 s, Position = (0.000000, -2544639.033401, 6497376.439740), Velocity = (0.000000, 7037.518743, 2756.180908)
+[0m[HW]     Downlink delay 16.994706 ms, Doppler shift SAT->UE 57.278357 kHz
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 609, Slot 4, Symbol 6, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 609.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 44
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 618, Slot 4, Symbol 8, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 618.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 1
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 627, Slot 4, Symbol 2, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 627.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 35
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 636, Slot 4, Symbol 2, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 636.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 38
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 645, Slot 4, Symbol 2, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 645.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 44
+[0m[93m[MAC]    [UE 0] RAR reception failed
+[0m[RLC]    Released RLC entity: ue_id=0, lc_id=1
+[0m[NR_RRC] RRC moved into IDLE state
+[0m[NAS]    [UE 0] Received NR_NAS_CONN_RELEASE_IND: cause OTHER
+[0m[NR_MAC] [UE0] Initializing MAC
+[0m[93m[PHY]    SSB position provided
+[0m[93m[NR_PHY] Starting sync detection
+[0m[PHY]    [UE thread Synch] Running Initial Synch 
+[0m[NR_PHY] Starting cell search with center freq: 2488400000, bandwidth: 25. Scanning for 1 number of GSCN.
+[0m[NR_PHY] Scanning GSCN: 0, with SSB offset: 60, SSB Freq: 0.000000
+[0m[32m[PHY]    Initial sync: pbch decoded sucessfully, ssb index 0
+[0m[PHY]    pbch rx ok. rsrp:51 dB/RE, adjust_rxgain:-1 dB
+[0m[NR_PHY] Cell Detected with GSCN: 0, SSB SC offset: 60, SSB Ref: 0.000000, PSS Corr peak: 90 dB, PSS Corr Average: 58
+[0m[PHY]    [UE0] In synch, rx_offset 60880 samples
+[0m[PHY]    [UE 0] Measured Carrier Frequency offset 57276 Hz
+[0m[32m[PHY]    Initial sync successful, PCI: 0
+[0m[PHY]    Got synch: hw_slot_offset 16, carrier off 57276 Hz, rxgain 0.000000 (DL 2488400000.000000 Hz, UL 1614900000.000000 Hz)
+[0m[32m[PHY]    UE synchronized! decoded_frame_rx=652 UE->init_sync_frame=0 trashed_frames=4
+[0m[PHY]    Resynchronizing RX by 60880 samples
+[0m[HW]     received write reorder clear context
+[0m
