@@ -57,3 +57,11 @@
    * delivery: https://hackmd.io/16Lfm4lLTHuzq-WrE7PUcA
    * GitHub: https://github.com/oliver-notes/WC-2026-M11302231-Oliver/blob/main/Lab5/Lab5_report.md
    * Peer review : Vote the Top3 (DL: 23:59, Dec. 2)
+ 
+* LAB6 : NTN Initial Access and RRC Connection Setup
+  * Assignment Information: Lab6
+  * Deadline : 12:00, Dec. 7
+  * Goal: In this lab, I use the OAI RFsimulator with a transparent LEO satellite channel to observe how a UE performs synchronization, reads MIB/SIB1/SIB19, completes 4-step Random Access and sets up the RRC connection under long propagation delay and Doppler shift, and compare it with the terrestrial procedure in Lab 5.
+  * delivery: https://hackmd.io/E5E7Zk_hR2KXi2KdHVOVAQ
+  * GitHub: https://github.com/oliver-notes/WC-2026-M11302231-Oliver/blob/main/Lab6/Lab6_report.md
+  * Peer review : Vote the Top3 (DL: 23:59, Dec. 9)
