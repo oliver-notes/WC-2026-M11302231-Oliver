@@ -65,3 +65,11 @@
   * delivery: https://hackmd.io/E5E7Zk_hR2KXi2KdHVOVAQ
   * GitHub: https://github.com/oliver-notes/WC-2026-M11302231-Oliver/blob/main/Lab6/Lab6_report.md
   * Peer review : Vote the Top3 (DL: 23:59, Dec. 9)
+ 
+* LAB7 : O-RAN Near-RT RIC and xApp
+  * Assignment Information: Lab7
+  * Deadline : 12:00, Dec. 14
+  * Goal: In this lab, I connect the OAI gNB to a FlexRIC Near-RT RIC over E2, attach xApps over E42, subscribe to E2SM-KPM, and compare the live UE-level measurements (throughput and PRB usage) under idle, downlink and uplink iperf3 traffic, showing that the xApp only observes the RAN and sends no control.
+  * delivery: https://hackmd.io/@oliver-notes/ry5GW7IeQg
+  * GitHub: https://github.com/oliver-notes/WC-2026-M11302231-Oliver/blob/main/Lab7/Lab7_report.md
+  * Peer review : Vote the Top3 (DL: 23:59, Dec. 16)
