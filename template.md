@@ -73,3 +73,11 @@
   * delivery: https://hackmd.io/@oliver-notes/ry5GW7IeQg
   * GitHub: https://github.com/oliver-notes/WC-2026-M11302231-Oliver/blob/main/Lab7/Lab7_report.md
   * Peer review : Vote the Top3 (DL: 23:59, Dec. 16)
+
+* LAB8 : Channel Models and KPM Observation
+  * Assignment Information: Lab8
+  * Deadline : 12:00, Dec. 21
+  * Goal: In this lab, I enable the OAI rfsimulator AWGN channel model, change the downlink noise at runtime through telnet, and use the KPM xApp to compare a good channel (noise -60 dB) with a bad one (noise -5 dB). The SINR fell from 48.1 dB to 10.1 dB and the throughput fell from about 24.2 to 9.0 Mbps, while PRB utilization changed only from 71% to 58%, showing that PRB utilization alone cannot explain channel quality or throughput.
+  * delivery: https://hackmd.io/@oliver-notes/SkmkjUJWQl
+  * GitHub: https://github.com/oliver-notes/WC-2026-M11302231-Oliver/blob/main/Lab8/Lab8_report.md
+  * Peer review : Vote the Top3 (DL: 23:59, Dec. 23)
